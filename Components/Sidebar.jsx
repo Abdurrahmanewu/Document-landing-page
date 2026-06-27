@@ -1,9 +1,9 @@
 import React from "react";
 
-const Sidebar = () => {
-  return <div>
-    <h1>Sidebar</h1>
-  </div>;
+const Sidebar = ({ docs }) => {
+  const roots = docs.filter((doc) => !doc.parent);
+  // console.log(roots);
+  return <div></div>;
 };
 
 export default Sidebar;
